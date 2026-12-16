@@ -45,7 +45,7 @@
 
 <h2 align="center">📦 Data Science & Agricultural Libraries</h2>
 
-<h3 align="center">🌌 R Ecosystem (Hex-Style Elements)</h3>
+<h3 align="center">🌌 R Ecosystem</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/agricolae-%E2%AC%A2-blue?style=plastic" alt="agricolae" />
   <img src="https://img.shields.io/badge/tidyverse-%E2%AC%A2-purple?style=plastic" alt="tidyverse" />
@@ -59,7 +59,7 @@
   <img src="https://img.shields.io/badge/Shiny-%E2%AC%A2-saddlebrown?style=plastic" alt="shiny" />
 </p>
 
-<h3 align="center">🌌 Python Ecosystem (Hex-Style Elements)</h3>
+<h3 align="center">🌌 Python Ecosystem</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/pandas-%E2%AC%A2-darkgreen?style=plastic" alt="pandas" />
   <img src="https://img.shields.io/badge/numpy-%E2%AC%A2-teal?style=plastic" alt="numpy" />
